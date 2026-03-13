@@ -1,0 +1,1 @@
+Este es un ejercicio para aprender a crear una rama diferenrte a la main y trabajar en ella, para despues subirla al github con su documentacion adecuada.
